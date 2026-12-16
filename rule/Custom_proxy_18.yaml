@@ -299,6 +299,7 @@ payload:
   - DOMAIN-SUFFIX,txxx.tube
   - DOMAIN-SUFFIX,xnxxvideos.me
   - DOMAIN-SUFFIX,iw01.xyz
+  - DOMAIN-SUFFIX,streamcdn.net
   
   # === 客户端 / API / 关键词命中 ===
   - DOMAIN-KEYWORD,client-rapi-missav
